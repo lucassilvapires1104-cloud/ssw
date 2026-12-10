@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "randomnicks",
+  "version": "${version}",
+  "name": "RandomNicks",
+  "description": "Randomiza os nicks dos jogadores (estilo Unstable SMP).",
+  "authors": ["xkamicase"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["me.randomnicks.RandomNicks"] },
+  "mixins": ["randomnicks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

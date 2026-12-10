@@ -1,0 +1,10 @@
+COMO COMPILAR (Fabric 1.21.11, Java 21)
+1) Baixe o "Fabric Example Mod" (branch 1.21.11) em github.com/FabricMC/fabric-example-mod
+   e copie a pasta "gradle/" + "gradlew" + "gradlew.bat" para dentro desta pasta
+   (ou rode "gradle wrapper" se ja tiver o Gradle instalado).
+2) Rode:  ./gradlew build
+3) O mod fica em build/libs/randomnicks-1.0.0.jar  (NAO use o -sources.jar)
+4) Coloque na pasta mods junto com o Fabric API.
+
+COMANDOS (nivel de op): /rn reroll [jogador] | /rn who | /rn reveal <nick>
+Config: config/randomnicks.json (nicks salvos). Listas de palavras: no codigo (ADJ / NOUN).
